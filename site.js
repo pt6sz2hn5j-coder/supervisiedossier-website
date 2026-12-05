@@ -9,3 +9,11 @@
     document.querySelectorAll('[data-price-note]').forEach(function(e){ e.hidden = false; });
   }
 })();
+
+(function(){
+var s = document.createElement('script');
+s.async = true;
+s.setAttribute('data-goatcounter', 'https://supervisiedossier.goatcounter.com/count');
+s.src = 'https://gc.zgo.at/count.js';
+document.head.appendChild(s);
+})();
