@@ -71,7 +71,7 @@ section.alt{background:var(--paper2)}
 .stepicon svg{width:62%;height:auto}
 @media(min-width:900px){.step{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}.step:has(>.vis:first-child){grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
 figure.shotfig{margin:0}
-figure.shotfig img{display:block;width:100%;border-radius:16px;box-shadow:0 24px 48px -20px oklch(0.25 0.05 60 / .45)}
+figure.shotfig img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 24px 48px -20px oklch(0.25 0.05 60 / .45)}
 figure.shotfig.missing{display:none}
 
 /* features */

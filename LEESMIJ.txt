@@ -6,7 +6,7 @@ Nog in te vullen
 - site-config.js: de App Store-link (zolang die leeg is, staat er 'Binnenkort in de App Store'). De site noemt geen prijs.
 - assets/icon-*.png: de app-iconen (staan er al).
 - assets/screens/: nieuwe schermafbeeldingen uit de opgeschoonde app, met deze namen:
-  sd-doelen.png, sd-sessie.png, sd-evaluatie.png
+  sd-doelen.webp, sd-sessie.webp, sd-evaluatie.webp (1600 x 1216 pixels)
   Ontbreekt een bestand, dan wordt die afbeelding gewoon niet getoond.
 
 Support-adres: support@supervisiedossier.nl (nog in te richten bij OVH).

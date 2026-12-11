@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://supervisiedossier.nl/sitemap.xml
